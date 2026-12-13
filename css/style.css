@@ -326,3 +326,43 @@ h2 {
   color: var(--text-muted);
   font-size: 0.92rem;
 }
+
+/* =========================================
+   RESPONSIVE TABLE (menu.html)
+   ========================================= */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.menu-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.menu-table th {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+}
+
+.menu-table tr:last-child td {
+  border-bottom: none;
+}
+
+.menu-table tr:hover td {
+  background-color: #fcf9f5;
+}
