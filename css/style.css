@@ -366,3 +366,133 @@ h2 {
 .menu-table tr:hover td {
   background-color: #fcf9f5;
 }
+
+/* =========================================
+   GALLERY GRID (galeri.html)
+   ========================================= */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background-color: var(--bg-dark);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  transition: transform 350ms ease, opacity 350ms ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+  opacity: 0.9;
+}
+
+.gallery-caption {
+  padding: 0.85rem 1rem;
+  background-color: var(--bg-card);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* =========================================
+   ORDER / BOOKING FORM (kontak.html)
+   ========================================= */
+.contact-layout {
+  display: grid;
+  gap: 2rem;
+}
+
+.info-box, .form-box {
+  background-color: var(--bg-card);
+  padding: 1.75rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 1.15rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 0.92rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  border: 1.5px solid var(--border-color);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: var(--bg-main);
+  transition: border-color var(--transition);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.35rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+  background-color: var(--bg-dark);
+  color: #e8dfd7;
+  padding-block: 3rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-grid h3 {
+  color: #ffffff;
+  margin-bottom: 0.65rem;
+  font-size: 1.15rem;
+}
+
+.footer-grid p, .footer-grid li {
+  font-size: 0.92rem;
+  color: #bfb3aa;
+  list-style: none;
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1.25rem;
+  font-size: 0.85rem;
+  color: #968980;
+}
