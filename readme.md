@@ -24,4 +24,4 @@ Website multi-page responsif untuk UMKM kuliner lokal **Titik Seru (TKSR Coffee)
 - Font: Google Fonts (`Syne` dan `Plus Jakarta Sans`).
 
 ## AI Log
-- Menggunakan AI sebagai asisten brainstorming struktur layout CSS Grid/Flexbox, penyusunan copywriting bertema Gen Z, dan pengecekan standar aksesibilitas HTML semantik. Seluruh penyesuaian kode, kompresi aset gambar, dan pengujian responsif dilakukan secara mandiri.
+- Menggunakan AI sebagai asisten brainstorming struktur layout CSS Grid/Flexbox, penyusunan copywriting bertema Gen Z, dan pengecekan standar aksesibilitas HTML semantik. Seluruh penyesuaian kode, dan pengujian responsif dilakukan secara mandiri.
