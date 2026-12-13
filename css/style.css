@@ -1,4 +1,6 @@
-
+/* =========================================
+   VARIABLES & RESET (Mobile-First)
+   ========================================= */
 :root {
   --bg-main: #faf6f0;
   --bg-card: #ffffff;
@@ -50,6 +52,9 @@ a {
   margin-inline: auto;
 }
 
+/* =========================================
+   ANIMATIONS (@keyframes)
+   ========================================= */
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
@@ -161,4 +166,163 @@ a {
 .nav-menu a:hover,
 .nav-menu a.active {
   color: var(--primary);
+}
+
+/* =========================================
+   BUTTONS & TYPOGRAPHY
+   ========================================= */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.3rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  margin-bottom: 0.6rem;
+}
+
+.section-pad {
+  padding-block: 4rem;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-header p {
+  color: var(--text-muted);
+}
+
+.badge {
+  display: inline-block;
+  background-color: #efe4d8;
+  color: var(--primary-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: transform var(--transition), background-color var(--transition);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1.5px solid var(--text-main);
+  color: var(--text-main);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--text-main);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   HERO SECTION (Flexbox + Grid)
+   ========================================= */
+.hero {
+  padding-block: 3rem 4rem;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2.2rem;
+  align-items: center;
+}
+
+.hero-text p {
+  color: var(--text-muted);
+  margin-block: 1rem 1.75rem;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* =========================================
+   BEST SELLER CARDS (CSS Grid)
+   ========================================= */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.menu-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition);
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.35rem;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.price-tag {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.card-body p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
 }
