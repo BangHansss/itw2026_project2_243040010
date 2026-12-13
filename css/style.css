@@ -5,9 +5,9 @@
   --bg-main: #faf6f0;
   --bg-card: #ffffff;
   --bg-dark: #1c1512;
-  --primary: #9e582a;       /* Warna Gula Aren */
+  --primary: #9e582a; /* Warna Gula Aren */
   --primary-dark: #7a411c;
-  --accent-blue: #1a4b8c;   /* Warna Logo Titik Seru */
+  --accent-blue: #1a4b8c; /* Warna Logo Titik Seru */
   --text-main: #231915;
   --text-muted: #63554e;
   --border-color: #e6dcd2;
@@ -18,7 +18,9 @@
   --transition: 250ms ease;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -121,7 +123,9 @@ a {
   height: 2.5px;
   background-color: var(--text-main);
   border-radius: 2px;
-  transition: transform var(--transition), opacity var(--transition);
+  transition:
+    transform var(--transition),
+    opacity var(--transition);
 }
 
 .nav-menu {
@@ -137,7 +141,10 @@ a {
   max-height: 0;
   overflow: hidden;
   opacity: 0;
-  transition: max-height 320ms ease, opacity 280ms ease, padding 280ms ease;
+  transition:
+    max-height 320ms ease,
+    opacity 280ms ease,
+    padding 280ms ease;
 }
 
 .nav-toggle:checked ~ .nav-menu {
@@ -171,7 +178,9 @@ a {
 /* =========================================
    BUTTONS & TYPOGRAPHY
    ========================================= */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: var(--font-heading);
   line-height: 1.2;
 }
@@ -219,7 +228,9 @@ h2 {
   font-size: 0.95rem;
   cursor: pointer;
   border: none;
-  transition: transform var(--transition), background-color var(--transition);
+  transition:
+    transform var(--transition),
+    background-color var(--transition);
 }
 
 .btn-primary {
@@ -387,7 +398,9 @@ h2 {
   width: 100%;
   height: 270px;
   object-fit: cover;
-  transition: transform 350ms ease, opacity 350ms ease;
+  transition:
+    transform 350ms ease,
+    opacity 350ms ease;
 }
 
 .gallery-item:hover img {
@@ -410,7 +423,8 @@ h2 {
   gap: 2rem;
 }
 
-.info-box, .form-box {
+.info-box,
+.form-box {
   background-color: var(--bg-card);
   padding: 1.75rem;
   border-radius: var(--radius);
@@ -483,7 +497,8 @@ h2 {
   font-size: 1.15rem;
 }
 
-.footer-grid p, .footer-grid li {
+.footer-grid p,
+.footer-grid li {
   font-size: 0.92rem;
   color: #bfb3aa;
   list-style: none;
@@ -542,7 +557,7 @@ h2 {
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-}/* =========================================
+} /* =========================================
    MEDIA QUERIES (Tablet 768px & Desktop 1024px+)
    ========================================= */
 @media (min-width: 768px) {
